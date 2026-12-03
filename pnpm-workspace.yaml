@@ -11,7 +11,8 @@ onlyBuiltDependencies:
   - sharp
   - workerd
 # Security floors for build-time transitive deps that the lockfile kept on
-# vulnerable versions (Dependabot: rollup GHSA < 4.59.0, yaml < 2.8.3).
+# vulnerable versions (Dependabot: rollup < 4.59.0, yaml < 2.8.3, terser < 5.51.3).
 overrides:
   rollup: ^4.59.0
   yaml: ^2.8.3
+  terser: ^5.51.3
