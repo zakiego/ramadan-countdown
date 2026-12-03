@@ -14,26 +14,26 @@
     "lint": "biome check ."
   },
   "dependencies": {
-    "@fontsource-variable/inter": "^5.2.8",
-    "@tanstack/react-router": "^1.170.17",
-    "@tanstack/react-start": "^1.168.27",
-    "framer-motion": "^12.23.26",
-    "react": "^19",
-    "react-dom": "^19",
-    "zod": "^3.22.4"
+    "@fontsource-variable/inter": "^5.3.0",
+    "@tanstack/react-router": "^1.170.46",
+    "@tanstack/react-start": "^1.170.0",
+    "framer-motion": "^12.43.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@biomejs/biome": "1.6.1",
-    "@cloudflare/vite-plugin": "^1.29.0",
-    "@tailwindcss/vite": "^4.2.2",
-    "@types/node": "^22.5.4",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "@vitejs/plugin-react": "^6.0.1",
-    "tailwindcss": "^4.2.2",
-    "typescript": "^6.0.2",
-    "vite": "^8.0.14",
-    "vitest": "^4.0.8",
-    "wrangler": "^4.74.0"
+    "@cloudflare/vite-plugin": "^1.70.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.1",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.170.0"
   }
 }
