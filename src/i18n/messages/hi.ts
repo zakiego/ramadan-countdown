@@ -289,5 +289,15 @@ export const hi: Messages = {
     notFoundMessage: "यह पेज नहीं मिल सका।",
     notFoundBack: "उलटी गिनती पर वापस जाएँ",
     languageLabel: "भाषा",
+
+    // Open-to-work dialog
+    openToWorkTitle: "नमस्ते, मैं ज़की हूँ",
+    openToWorkBefore: "मैं ",
+    openToWorkHighlight: "काम के लिए उपलब्ध",
+    openToWorkAfter:
+      " हूँ। अगर आपकी टीम को वेब बनाने वाले किसी व्यक्ति की ज़रूरत है, तो मैं मदद के लिए तैयार हूँ। चलिए बात करते हैं, शायद हम सही मेल हों",
+    openToWorkCta: "बात करें",
+    openToWorkLater: "बाद में",
+    openToWorkBubble: "ज़की से मिलें",
   },
 };

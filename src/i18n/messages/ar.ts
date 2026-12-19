@@ -319,5 +319,15 @@ export const ar: Messages = {
     notFoundMessage: "تعذّر العثور على هذه الصفحة.",
     notFoundBack: "العودة إلى العد التنازلي",
     languageLabel: "اللغة",
+
+    // Open-to-work dialog
+    openToWorkTitle: "مرحبًا، أنا زكي",
+    openToWorkBefore: "أنا ",
+    openToWorkHighlight: "متاح للعمل",
+    openToWorkAfter:
+      ". إذا كان فريقك يحتاج إلى شخص يبني للويب، فأنا مستعد للمساعدة. لنتحدث، ربما نكون مناسبين",
+    openToWorkCta: "لنتحدث",
+    openToWorkLater: "لاحقًا",
+    openToWorkBubble: "تعرّف على زكي",
   },
 };
