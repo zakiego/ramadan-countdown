@@ -312,5 +312,15 @@ export const es: Messages = {
     notFoundMessage: "No se encontró esta página.",
     notFoundBack: "Volver a la cuenta atrás",
     languageLabel: "Idioma",
+
+    // Open-to-work dialog
+    openToWorkTitle: "Hola, soy Zaki",
+    openToWorkBefore: "Estoy ",
+    openToWorkHighlight: "disponible para trabajar",
+    openToWorkAfter:
+      ". Si tu equipo necesita a alguien que construya para la web, puedo ayudar. Hablemos, quizá encajamos",
+    openToWorkCta: "Hablemos",
+    openToWorkLater: "Quizá luego",
+    openToWorkBubble: "Conoce a Zaki",
   },
 };

@@ -323,5 +323,15 @@ export const en: Messages = {
     notFoundMessage: "This page could not be found.",
     notFoundBack: "Back to the countdown",
     languageLabel: "Language",
+
+    // Open-to-work dialog
+    openToWorkTitle: "Hi, I'm Zaki",
+    openToWorkBefore: "I'm ",
+    openToWorkHighlight: "open to work",
+    openToWorkAfter:
+      ". If your team needs someone to build for the web, I'm happy to help. Let's talk, we might be a good fit",
+    openToWorkCta: "Let's talk",
+    openToWorkLater: "Maybe later",
+    openToWorkBubble: "Get to know Zaki",
   },
 };

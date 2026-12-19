@@ -283,5 +283,15 @@ export const zh: Messages = {
     notFoundMessage: "找不到该页面。",
     notFoundBack: "返回倒计时",
     languageLabel: "语言",
+
+    // Open-to-work dialog
+    openToWorkTitle: "你好，我是 Zaki",
+    openToWorkBefore: "我正在",
+    openToWorkHighlight: "寻找工作机会",
+    openToWorkAfter:
+      "。如果你的团队需要一位做网页的人，我很乐意帮忙。聊聊吧，说不定我们很合拍",
+    openToWorkCta: "聊一聊",
+    openToWorkLater: "以后再说",
+    openToWorkBubble: "认识 Zaki",
   },
 };

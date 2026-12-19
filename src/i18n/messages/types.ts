@@ -132,6 +132,16 @@ export interface UiMessages {
 
   // Language switcher
   languageLabel: string;
+
+  // Open-to-work dialog and the corner bubble that reopens it. The sentence is
+  // split so the highlighted phrase can carry its own underline.
+  openToWorkTitle: string;
+  openToWorkBefore: string;
+  openToWorkHighlight: string;
+  openToWorkAfter: string;
+  openToWorkCta: string;
+  openToWorkLater: string;
+  openToWorkBubble: string;
 }
 
 /** The full translation contract every locale must implement. */

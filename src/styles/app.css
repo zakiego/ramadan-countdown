@@ -10,6 +10,96 @@
   --animate-float: float 10s ease-in-out infinite;
   --animate-float-delayed: float 12s ease-in-out infinite 2s;
 
+  /* Open-to-work dialog and its corner bubble */
+  --animate-dialog-in: dialog-in 200ms cubic-bezier(0.23, 1, 0.32, 1);
+  --animate-backdrop-in: fade-in 200ms ease-out;
+  --animate-rise-in: rise-in 220ms cubic-bezier(0.23, 1, 0.32, 1) both;
+  --animate-wave: wave 1.2s ease-in-out 300ms 2 both;
+  --animate-wave-idle: wave-idle 4s ease-in-out 600ms infinite;
+  --animate-draw-x: draw-x 700ms cubic-bezier(0.77, 0, 0.175, 1) 450ms both;
+  --animate-draw-x-rtl: draw-x-rtl 700ms cubic-bezier(0.77, 0, 0.175, 1) 450ms
+    both;
+
+  @keyframes dialog-in {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+  }
+
+  @keyframes rise-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+  }
+
+  /* A friendly hello: the hand swings back and forth, then rests. */
+  @keyframes wave {
+    0%,
+    100% {
+      transform: rotate(0deg);
+    }
+    15% {
+      transform: rotate(22deg);
+    }
+    30% {
+      transform: rotate(-10deg);
+    }
+    45% {
+      transform: rotate(20deg);
+    }
+    60% {
+      transform: rotate(-6deg);
+    }
+    75% {
+      transform: rotate(12deg);
+    }
+  }
+
+  /* The bubble's hand: one quick wave, then a rest, on repeat. */
+  @keyframes wave-idle {
+    0%,
+    30%,
+    100% {
+      transform: rotate(0deg);
+    }
+    5% {
+      transform: rotate(22deg);
+    }
+    10% {
+      transform: rotate(-10deg);
+    }
+    15% {
+      transform: rotate(20deg);
+    }
+    20% {
+      transform: rotate(-6deg);
+    }
+    25% {
+      transform: rotate(12deg);
+    }
+  }
+
+  /* An underline drawn in reading order. */
+  @keyframes draw-x {
+    from {
+      clip-path: inset(-2px 100% -2px -2px);
+    }
+    to {
+      clip-path: inset(-2px);
+    }
+  }
+
+  @keyframes draw-x-rtl {
+    from {
+      clip-path: inset(-2px -2px -2px 100%);
+    }
+    to {
+      clip-path: inset(-2px);
+    }
+  }
+
   @keyframes fade-in {
     0% {
       opacity: 0;
@@ -52,7 +142,15 @@ html {
     animation: fade-in 0.4s ease-out forwards;
   }
   .animate-float,
-  .animate-float-delayed {
+  .animate-float-delayed,
+  .animate-wave,
+  .animate-wave-idle,
+  .animate-draw-x,
+  .animate-draw-x-rtl {
     animation: none;
+  }
+  .animate-dialog-in,
+  .animate-rise-in {
+    animation: fade-in 200ms ease-out both;
   }
 }

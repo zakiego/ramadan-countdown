@@ -1,4 +1,5 @@
 import { DevDatePicker } from "@/components/DevDatePicker";
+import { OpenToWork } from "@/components/OpenToWork";
 import { DevDateProvider } from "@/context/DevDateContext";
 import { LOCALE_META, localeFromPathname } from "@/i18n/config";
 import { I18nProvider } from "@/i18n/context";
@@ -63,6 +64,7 @@ function RootDocument({ children }: { children: ReactNode }) {
           <MotionConfig reducedMotion="user">
             <DevDateProvider>
               {children}
+              <OpenToWork />
               <DevDatePicker />
             </DevDateProvider>
           </MotionConfig>
