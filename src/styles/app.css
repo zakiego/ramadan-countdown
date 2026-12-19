@@ -41,6 +41,11 @@
   }
 }
 
+/* A quick double tap on a link doesn't zoom the page; pinch zoom still works. */
+html {
+  touch-action: manipulation;
+}
+
 @media (prefers-reduced-motion: reduce) {
   /* Keep the opacity fade, drop all movement */
   .animate-slide-up {
